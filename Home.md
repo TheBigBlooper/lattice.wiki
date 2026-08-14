@@ -30,7 +30,7 @@ That last clause is the interesting one, and most of what is written here is abo
 
 | If you want to | Go to |
 |----------------|-------|
-| **Watch it, before reading anything** | [Demo Videos](https://github.com/TheBigBlooper/lattice/wiki/Demo-Videos) - build, deploy, and the operator console |
+| **Watch it, before reading anything** | [Demo Videos](https://github.com/TheBigBlooper/lattice/wiki/Demo-Videos) - the running cluster in Headlamp, the operator console, and a ticket being worked end to end with Claude |
 | **Understand the system and judge whether it holds up** | [The tour](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md) |
 | **Run three federating baselines on your own machine** | [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/blob/dev/DEVELOPMENT.md), then the tour's [Run it yourself](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md#5-run-it-yourself) |
 | **Break it on purpose and see what it claims** | [The demo runbook](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/demo_runbook.md) |
@@ -61,6 +61,7 @@ Kept near the top rather than buried, because it is the most useful section for 
 - **Hosting is deliberately not chosen.** Nothing yet needs to be reachable from outside a developer's machine.
 - **Metrics exist and the console reads them; nothing collects them.** Every service serves Prometheus exposition on its own management port, and the console's Metrics view reads them through a guarded contract operation. There is no scraper, no storage, no alerting, and nothing that remembers.
 - **There is no production environment.** The environment map has dev and prod columns; only local is real.
+- **One accessibility bar is knowingly not met.** The light theme's `degraded` label clears 3:1 but not the 4.5:1 that WCAG AA requires, because no colour in Material's orange ramp does. It is recorded as a regression rather than dressed up as an equivalent threshold, and bounded by a rule that holds everywhere on this console: colour is never the sole indicator, so every state renders its colour, its glyph **and** its word.
 
 The full list, with the measurements behind each, is [section 6 of the tour](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md#6-what-is-not-built-and-what-is-not-proven).
 
@@ -71,6 +72,8 @@ The full list, with the measurements behind each, is [section 6 of the tour](htt
 Tickets are GitHub issues ranked by a priority label, built test-first on a branch off `dev`. A founder builds and runs the branch on the three-baseline stack **before any pull request exists**, which is the opposite of the usual order and deliberate: a pull request opened early invites review of something nobody has run. `main` advances only by fast-forward.
 
 The reason the commit messages are long is that this project treats **why** as the durable artifact. A diff shows what changed; the reasoning is what stops the same question being re-litigated in three months.
+
+The loop is easier to watch than to read about: the [first demo video](https://github.com/TheBigBlooper/lattice/wiki/Demo-Videos) is a real ticket worked end to end with Claude, and the document it produced is in the repository, so the recording and its output can be read against each other.
 
 Detail: [team_workflow.md](https://github.com/TheBigBlooper/lattice/blob/dev/docs/protocol/team_workflow.md) · [core_protocol.md](https://github.com/TheBigBlooper/lattice/blob/dev/docs/protocol/core_protocol.md)
 
