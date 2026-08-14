@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TheBigBlooper/lattice/dev/ui/status-console/public/lattice.png" width="120" alt="lattice" />
+<img src="https://raw.githubusercontent.com/TheBigBlooper/lattice/main/ui/status-console/public/lattice.png" width="120" alt="lattice" />
 
 <h1>Lattice</h1>
 
@@ -31,11 +31,11 @@ That last clause is the interesting one, and most of what is written here is abo
 | If you want to | Go to |
 |----------------|-------|
 | **Watch it, before reading anything** | [Demo Videos](https://github.com/TheBigBlooper/lattice/wiki/Demo-Videos) - the running cluster in Headlamp, the operator console, and a ticket being worked end to end with Claude |
-| **Understand the system and judge whether it holds up** | [The tour](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md) |
-| **Run three federating baselines on your own machine** | [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/blob/dev/DEVELOPMENT.md), then the tour's [Run it yourself](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md#5-run-it-yourself) |
-| **Break it on purpose and see what it claims** | [The demo runbook](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/demo_runbook.md) |
-| **Rebuild it from nothing** | [Build it yourself](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/build_it_yourself.md) |
-| **Find a specific rule or decision** | [The docs hub](https://github.com/TheBigBlooper/lattice/blob/dev/docs/README.md) |
+| **Understand the system and judge whether it holds up** | [The tour](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/_index.md) |
+| **Run three federating baselines on your own machine** | [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/blob/main/DEVELOPMENT.md), then the tour's [Run it yourself](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md#5-run-it-yourself) |
+| **Break it on purpose and see what it claims** | [The demo runbook](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/demo_runbook.md) |
+| **Rebuild it from nothing** | [Build it yourself](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/build_it_yourself.md) |
+| **Find a specific rule or decision** | [The docs hub](https://github.com/TheBigBlooper/lattice/blob/main/docs/README.md) |
 
 ---
 
@@ -49,7 +49,7 @@ That last clause is the interesting one, and most of what is written here is abo
 
 **Delivered, not hosted.** A baseline ships as exported image archives plus the Helm chart, and the customer runs the clusters. There is no Lattice registry and no Lattice-hosted cluster, which is what makes an air-gapped install a normal case rather than a special one.
 
-Each of these is a numbered entry in [locked_decisions.md](https://github.com/TheBigBlooper/lattice/blob/dev/docs/reference/locked_decisions.md), which is append-only: a superseded decision is struck by a later one rather than edited away, so the reasoning that was rejected stays readable alongside the reasoning that won.
+Each of these is a numbered entry in [locked_decisions.md](https://github.com/TheBigBlooper/lattice/blob/main/docs/reference/locked_decisions.md), which is append-only: a superseded decision is struck by a later one rather than edited away, so the reasoning that was rejected stays readable alongside the reasoning that won.
 
 ---
 
@@ -62,7 +62,7 @@ Kept near the top rather than buried, because it is the most useful section for 
 - **Metrics exist and the console reads them; nothing collects them.** Every service serves Prometheus exposition on its own management port, and the console's Metrics view reads them through a guarded contract operation. There is no scraper, no storage, no alerting, and nothing that remembers.
 - **There is no production environment.** The environment map has dev and prod columns; only local is real.
 
-The full list, with the measurements behind each, is [section 6 of the tour](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md#6-what-is-not-built-and-what-is-not-proven).
+The full list, with the measurements behind each, is [section 6 of the tour](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/_index.md#6-what-is-not-built-and-what-is-not-proven).
 
 ---
 
@@ -74,10 +74,10 @@ The reason the commit messages are long is that this project treats **why** as t
 
 The loop is easier to watch than to read about: the [first demo video](https://github.com/TheBigBlooper/lattice/wiki/Demo-Videos) is a real ticket worked end to end with Claude, and the document it produced is in the repository, so the recording and its output can be read against each other.
 
-Detail: [team_workflow.md](https://github.com/TheBigBlooper/lattice/blob/dev/docs/protocol/team_workflow.md) · [core_protocol.md](https://github.com/TheBigBlooper/lattice/blob/dev/docs/protocol/core_protocol.md)
+Detail: [team_workflow.md](https://github.com/TheBigBlooper/lattice/blob/main/docs/protocol/team_workflow.md) · [core_protocol.md](https://github.com/TheBigBlooper/lattice/blob/main/docs/protocol/core_protocol.md)
 
 ---
 
 ## License
 
-[0BSD](https://github.com/TheBigBlooper/lattice/blob/dev/LICENSE) - use it for anything, commercially or otherwise, with or without modification, with no conditions at all. Not even the copyright notice has to travel with copies.
+[0BSD](https://github.com/TheBigBlooper/lattice/blob/main/LICENSE) - use it for anything, commercially or otherwise, with or without modification, with no conditions at all. Not even the copyright notice has to travel with copies.
