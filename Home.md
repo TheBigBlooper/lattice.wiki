@@ -61,7 +61,6 @@ Kept near the top rather than buried, because it is the most useful section for 
 - **Hosting is deliberately not chosen.** Nothing yet needs to be reachable from outside a developer's machine.
 - **Metrics exist and the console reads them; nothing collects them.** Every service serves Prometheus exposition on its own management port, and the console's Metrics view reads them through a guarded contract operation. There is no scraper, no storage, no alerting, and nothing that remembers.
 - **There is no production environment.** The environment map has dev and prod columns; only local is real.
-- **One accessibility bar is knowingly not met.** The light theme's `degraded` label clears 3:1 but not the 4.5:1 that WCAG AA requires, because no colour in Material's orange ramp does. It is recorded as a regression rather than dressed up as an equivalent threshold, and bounded by a rule that holds everywhere on this console: colour is never the sole indicator, so every state renders its colour, its glyph **and** its word.
 
 The full list, with the measurements behind each, is [section 6 of the tour](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md#6-what-is-not-built-and-what-is-not-proven).
 
