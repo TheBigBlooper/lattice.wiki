@@ -10,11 +10,11 @@ Each video is hosted on Google Drive. This wiki is public, so what controls who 
 
 **[Watch](https://drive.google.com/file/d/1Qb4m2nL8h6fO3yS9cd4rVQ6PiJng3aSK/view?usp=drive_link)**
 
-**A ticket being worked end to end with Claude**, from picking the GitHub issue to the document that came out of it. The artifact produced is [docs/tour/build_it_yourself.md](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/build_it_yourself.md), the reconstruction guide, so the video and its output can be read against each other.
+**A ticket being worked end to end with Claude**, from picking the GitHub issue to the document that came out of it. The artifact produced is [docs/tour/build_it_yourself.md](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/build_it_yourself.md), the reconstruction guide, so the video and its output can be read against each other.
 
 This is the part of the project that is hardest to convey in writing, because the protocol documents describe the loop and a recording shows it running: the ticket claimed before any code is touched, the deliverable confirmed before work starts, the branch cut off `dev`, and the gates deciding whether the change is finished rather than a judgement call.
 
-Written companions: [section 7 of the tour](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md#7-how-a-change-actually-lands) for the shape of that loop, [team_workflow.md](https://github.com/TheBigBlooper/lattice/blob/dev/docs/protocol/team_workflow.md) for the narrative version, and [CLAUDE.md](https://github.com/TheBigBlooper/lattice/blob/dev/CLAUDE.md) for the rules the session is running under.
+Written companions: [section 7 of the tour](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/_index.md#7-how-a-change-actually-lands) for the shape of that loop, [team_workflow.md](https://github.com/TheBigBlooper/lattice/blob/main/docs/protocol/team_workflow.md) for the narrative version, and [CLAUDE.md](https://github.com/TheBigBlooper/lattice/blob/main/CLAUDE.md) for the rules the session is running under.
 
 ## 2. Pod Setup
 
@@ -32,7 +32,7 @@ For a quick text answer across all three clusters without opening anything:
 ./deploy/k8s/mesh-clusters.sh pods
 ```
 
-Written companions: [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/blob/dev/DEVELOPMENT.md#headlamp-the-local-cluster-viewer) for installing Headlamp, why it was chosen over Lens, and the `k9s` and VS Code alternatives; [qa_protocol.md](https://github.com/TheBigBlooper/lattice/blob/dev/docs/protocol/qa_protocol.md) for the local run that gets a stack into this state.
+Written companions: [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/blob/main/DEVELOPMENT.md#headlamp-the-local-cluster-viewer) for installing Headlamp, why it was chosen over Lens, and the `k9s` and VS Code alternatives; [qa_protocol.md](https://github.com/TheBigBlooper/lattice/blob/main/docs/protocol/qa_protocol.md) for the local run that gets a stack into this state.
 
 ## 3. React Console
 
@@ -40,7 +40,7 @@ Written companions: [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/bl
 
 The operator view: one container per baseline, answering "is this baseline healthy?" before it answers "what is each service doing?". The cluster verdict leads, the per-service breakdown sits beneath it, and the discovered mesh takes the wider column beside it. Colour is never the only signal, so every state renders its colour, its glyph and its word.
 
-Written companion: [docs/design/ui/](https://github.com/TheBigBlooper/lattice/blob/dev/docs/design/ui/_index.md) for the visual direction and the decisions behind it.
+Written companion: [docs/design/ui/](https://github.com/TheBigBlooper/lattice/blob/main/docs/design/ui/_index.md) for the visual direction and the decisions behind it.
 
 ---
 
@@ -58,11 +58,11 @@ The videos show the system working as well as when it is broken. Failures are tr
 ./deploy/k8s/mesh-clusters.sh scenario foreign-authority
 ```
 
-Running them in an order that builds an argument rather than one at a time out of curiosity. The [demo runbook](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/demo_runbook.md) is that order, with what to watch on each, how long each recovery takes, and which properties a scenario **asserts** as against merely displays.
+Running them in an order that builds an argument rather than one at a time out of curiosity. The [demo runbook](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/demo_runbook.md) is that order, with what to watch on each, how long each recovery takes, and which properties a scenario **asserts** as against merely displays.
 
 ---
 
 ## Where to go next
 
-- [Take the tour](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md) - what Lattice is and why it is built this way, including what is deliberately not built and not proven.
-- [The docs hub](https://github.com/TheBigBlooper/lattice/blob/dev/docs/README.md) - everything else, one or two clicks away.
+- [Take the tour](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/_index.md) - what Lattice is and why it is built this way, including what is deliberately not built and not proven.
+- [The docs hub](https://github.com/TheBigBlooper/lattice/blob/main/docs/README.md) - everything else, one or two clicks away.
