@@ -46,7 +46,7 @@ Written companion: [docs/design/ui/](https://github.com/TheBigBlooper/lattice/bl
 
 ## Then break it on purpose
 
-The videos show the system working as well as when it is broken. It failures are triggered by running each of the scenarios below to assert a property rather than printing a log.
+The videos show the system working as well as when it is broken. Failures are triggered by running each of the scenarios below to assert a property rather than printing a log.
 
 ```bash
 ./deploy/k8s/mesh-clusters.sh scenario peer-lost
