@@ -46,7 +46,7 @@ Written companion: [docs/design/ui/](https://github.com/TheBigBlooper/lattice/bl
 
 ## Then break it on purpose
 
-The videos show the system working. The more useful exercise is watching it fail, because each scenario asserts a property rather than printing a log:
+The videos show the system working as well as when it is broken. It failures are triggered by running each of the scenarios below to assert a property rather than printing a log.
 
 ```bash
 ./deploy/k8s/mesh-clusters.sh scenario peer-lost
@@ -58,7 +58,7 @@ The videos show the system working. The more useful exercise is watching it fail
 ./deploy/k8s/mesh-clusters.sh scenario foreign-authority
 ```
 
-Run them in an order that builds an argument rather than one at a time out of curiosity. The [demo runbook](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/demo_runbook.md) is that order, with what to watch on each, how long each recovery takes, and which properties a scenario **asserts** as against merely displays.
+Running them in an order that builds an argument rather than one at a time out of curiosity. The [demo runbook](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/demo_runbook.md) is that order, with what to watch on each, how long each recovery takes, and which properties a scenario **asserts** as against merely displays.
 
 ---
 
