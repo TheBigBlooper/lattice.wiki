@@ -32,7 +32,7 @@ That last clause is the interesting one, and most of what is written here is abo
 |----------------|-------|
 | **Watch it, before reading anything** | [Demo Videos](https://github.com/TheBigBlooper/lattice/wiki/Demo-Videos) - the running cluster in Headlamp, the operator console, and a ticket being worked end to end with Claude |
 | **Understand the system and judge whether it holds up** | [The tour](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/_index.md) |
-| **Run three federating baselines on your own machine** | [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/blob/main/DEVELOPMENT.md), then the tour's [Run it yourself](https://github.com/TheBigBlooper/lattice/blob/dev/docs/tour/_index.md#5-run-it-yourself) |
+| **Run three federating baselines on your own machine** | [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/blob/main/DEVELOPMENT.md), then the tour's [Run it yourself](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/_index.md#5-run-it-yourself) |
 | **Break it on purpose and see what it claims** | [The demo runbook](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/demo_runbook.md) |
 | **Rebuild it from nothing** | [Build it yourself](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/build_it_yourself.md) |
 | **Find a specific rule or decision** | [The docs hub](https://github.com/TheBigBlooper/lattice/blob/main/docs/README.md) |
