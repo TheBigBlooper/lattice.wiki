@@ -58,7 +58,9 @@ The videos show the system working as well as when it is broken. Failures are tr
 ./deploy/k8s/mesh-clusters.sh scenario foreign-authority
 ```
 
-Running them in an order that builds an argument rather than one at a time out of curiosity. The [demo runbook](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/demo_runbook.md) is that order, with what to watch on each, how long each recovery takes, and which properties a scenario **asserts** as against merely displays.
+Run them in an order that builds an argument rather than one at a time out of curiosity. 
+
+The [demo runbook](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/demo_runbook.md) is that order, with what to watch on each, how long each recovery takes, and which properties a scenario **asserts** as against merely displays.
 
 ---
 
