@@ -8,9 +8,10 @@ Each video is hosted on Google Drive. This wiki is public, so what controls who 
 
 ## 1. Build it Yourself
 
-**[Watch](https://drive.google.com/file/d/1Qb4m2nL8h6fO3yS9cd4rVQ6PiJng3aSK/view?usp=drive_link)**
+### Watch
 
-**[Youtube](https://youtu.be/oUPDgrWbkEU)**
+- **[Google Drive](https://drive.google.com/file/d/1Qb4m2nL8h6fO3yS9cd4rVQ6PiJng3aSK/view?usp=drive_link)**
+- **[Youtube](https://youtu.be/oUPDgrWbkEU)**
 
 **A ticket being worked end to end with Claude**, from picking the GitHub issue to the document that came out of it. The artifact produced is [docs/tour/build_it_yourself.md](https://github.com/TheBigBlooper/lattice/blob/main/docs/tour/build_it_yourself.md), the reconstruction guide, so the video and its output can be read against each other.
 
@@ -20,9 +21,10 @@ Written companions: [section 7 of the tour](https://github.com/TheBigBlooper/lat
 
 ## 2. Pod Setup
 
-**[Watch](https://drive.google.com/file/d/1J1xBZIKWC1e1xx_NmW3xVGLI65AGwLer/view?usp=drive_link)**
+### Watch
 
-**[Youtube](https://youtu.be/o6bsRN3tkF0)**
+- **[Google Drive](https://drive.google.com/file/d/1J1xBZIKWC1e1xx_NmW3xVGLI65AGwLer/view?usp=drive_link)**
+- **[Youtube](https://youtu.be/o6bsRN3tkF0)**
 
 **The running cluster seen in [Headlamp](https://headlamp.dev/)** - what is actually scheduled, at the Kubernetes layer rather than through anything Lattice wrote about itself. Headlamp is a desktop viewer that reads your existing kubeconfig, so all three baseline clusters appear with no configuration.
 
@@ -40,9 +42,10 @@ Written companions: [DEVELOPMENT.md](https://github.com/TheBigBlooper/lattice/bl
 
 ## 3. React Console
 
-**[Watch](https://drive.google.com/file/d/1rsrF9MvPpROn-yxlb2yPLnjW8MTT637O/view?usp=drive_link)**
+### Watch
 
-**[Youtube](https://youtu.be/lGCZTK5p9HY)**
+- **[Google Drive](https://drive.google.com/file/d/1rsrF9MvPpROn-yxlb2yPLnjW8MTT637O/view?usp=drive_link)**
+- **[Youtube](https://youtu.be/lGCZTK5p9HY)**
 
 The operator view: one container per baseline, answering "is this baseline healthy?" before it answers "what is each service doing?". The cluster verdict leads, the per-service breakdown sits beneath it, and the discovered mesh takes the wider column beside it. Colour is never the only signal, so every state renders its colour, its glyph and its word.
 
